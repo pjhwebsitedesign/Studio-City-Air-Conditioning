@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Studio City Air Conditioning | Premier HVAC Services</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#f8f9fa",
+                        "on-primary-fixed-variant": "#004491",
+                        "on-tertiary-fixed-variant": "#604100",
+                        "surface-container": "#edeeef",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#f8f9fa",
+                        "outline": "#727784",
+                        "on-secondary-container": "#5a647c",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#001a40",
+                        "tertiary": "#593b00",
+                        "surface-container-low": "#f3f4f5",
+                        "primary-container": "#0056b3",
+                        "background": "#f8f9fa",
+                        "primary": "#003f87",
+                        "surface-container-high": "#e7e8e9",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#3c475d",
+                        "inverse-primary": "#acc7ff",
+                        "inverse-on-surface": "#f0f1f2",
+                        "primary-fixed": "#d7e2ff",
+                        "outline-variant": "#c2c6d4",
+                        "surface-variant": "#e1e3e4",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#424752",
+                        "on-secondary-fixed": "#101b30",
+                        "on-tertiary-fixed": "#281800",
+                        "tertiary-fixed-dim": "#ffba3f",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#bbc6e2",
+                        "on-primary": "#ffffff",
+                        "primary-fixed-dim": "#acc7ff",
+                        "secondary": "#545e76",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#ffc66b",
+                        "surface-tint": "#115cb9",
+                        "surface-dim": "#d9dadb",
+                        "tertiary-fixed": "#ffdeae",
+                        "on-primary-container": "#bbd0ff",
+                        "tertiary-container": "#785100",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#d7e2ff",
+                        "on-background": "#191c1d",
+                        "secondary-container": "#d7e2ff",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-surface": "#191c1d",
+                        "inverse-surface": "#2e3132"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(24px);
+        }
+        .cooling-gradient {
+            background: linear-gradient(135deg, #003f87 0%, #0056b3 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- Climate Status Bar -->
+<div class="h-10 bg-surface-container-highest flex items-center justify-between px-8">
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-primary" style="font-variation-settings: 'FILL' 1;">emergency</span>
+<span class="text-[10px] font-bold tracking-[0.05em] uppercase text-on-surface-variant font-label">24/7 Emergency Service</span>
+</div>
+<div class="hidden md:flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-primary">thermostat</span>
+<span class="text-[10px] font-bold tracking-[0.05em] uppercase text-on-surface-variant font-label">Studio City: 78°F</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-primary" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-[10px] font-bold tracking-[0.05em] uppercase text-on-surface-variant font-label">Licensed &amp; Insured</span>
+</div>
+</div>
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_12px_32px_-4px_rgba(25,28,29,0.06)] mt-10">
+<div class="flex justify-between items-center h-20 px-8 max-w-screen-2xl mx-auto">
+<a class="text-xl font-bold tracking-tighter text-blue-900 dark:text-blue-100 font-headline uppercase" href="index.html">
+                Studio City Air Conditioning
+            </a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-blue-700 dark:text-blue-300 border-b-2 border-blue-700 dark:border-blue-300 pb-1 font-medium text-sm transition-all font-body" href="services.html">Services</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-800 transition-colors text-sm font-body" href="services.html">Maintenance</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-800 transition-colors text-sm font-body" href="contact.html">Emergency</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-800 transition-colors text-sm font-body" href="about.html">About</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-800 transition-colors text-sm font-body" href="testimonials.html">Reviews</a>
+</div>
+<div class="flex items-center gap-4">
+<a class="hidden lg:block text-blue-900 dark:text-blue-400 font-bold font-body" href="tel:7478377697">(747) 837-7697</a>
+<a href="contact.html" class="cooling-gradient text-white px-6 py-3 rounded-md font-bold text-sm hover:scale-105 transition-transform active:scale-95 inline-block">
+                    Request Quote
+                </a>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center overflow-hidden bg-surface-container-low">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-90" alt="Professional HVAC technician in a clean uniform inspecting a modern outdoor air conditioning unit during a bright sunny day" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuu73pwraJgRMLOlrRevmUdwkh4eXDhsNjBeJXFXLRgTWztx1xIOpT8GPwewkbda2bT0zuEyqWV3ZjeLv5NIPTgW-WewdDLmH2WaBhdhMl-jptjXPJilHqyjiJLMbteyw3zdywXeacheqRo-abzYrnsXhE3bD_eQhljQgvXi6RmIAVdyK2Xj_kmLqgx2kG5BKcdzqnK_bjbaTAM520clYmIRilwGMtnr37j8jyhI9r1-5E4tPHZ4RgIKzUS8z3kyyEVMiEdjRqlQzt"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/60 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-screen-2xl mx-auto px-8 w-full">
+<div class="max-w-3xl">
+<div class="inline-flex items-center gap-2 bg-surface-container-lowest/80 backdrop-blur-md px-4 py-2 rounded-full mb-8 shadow-sm">
+<span class="flex">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-sm" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</span>
+<span class="text-xs font-bold font-label tracking-wider text-on-surface">4.9 STARS ON GOOGLE</span>
+</div>
+<h1 class="text-6xl md:text-8xl font-extrabold font-headline leading-[0.95] tracking-tighter text-primary mb-8">
+                        Studio City's Most Trusted HVAC Contractor
+                    </h1>
+<p class="text-xl md:text-2xl text-on-surface-variant font-body mb-10 max-w-xl leading-relaxed">
+                        4.9 Stars, 24/7 Emergency Service, Residential &amp; Commercial climate solutions.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a href="contact.html" class="cooling-gradient text-white px-8 py-5 rounded-md font-bold text-lg hover:scale-102 transition-all shadow-xl inline-flex items-center justify-center">
+                            Request a Free Quote
+                        </a>
+<a class="bg-surface-container-lowest text-on-surface px-8 py-5 rounded-md font-bold text-lg hover:bg-white transition-all flex items-center justify-center gap-3" href="tel:7478377697">
+<span class="material-symbols-outlined">call</span>
+                            (747) 837-7697
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Section (Bento Style) -->
+<section class="py-24 px-8 max-w-screen-2xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface-container-low p-10 rounded-xl flex flex-col justify-between min-h-[240px]">
+<span class="material-symbols-outlined text-primary text-4xl">verified_user</span>
+<div>
+<h3 class="font-headline text-2xl font-bold text-primary mb-2">Licensed &amp; Insured</h3>
+<p class="text-on-surface-variant font-body">Full liability protection for your peace of mind and property safety.</p>
+</div>
+</div>
+<div class="bg-primary p-10 rounded-xl flex flex-col justify-between min-h-[240px] text-white">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-4xl" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<div>
+<h3 class="font-headline text-2xl font-bold mb-2">24/7 Emergency Service</h3>
+<p class="text-primary-fixed-dim font-body">Fast response times when you need it most. No extra charge for late nights.</p>
+</div>
+</div>
+<div class="bg-surface-container-highest p-10 rounded-xl flex flex-col justify-between min-h-[240px]">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div>
+<h3 class="font-headline text-2xl font-bold text-primary mb-2">4.9 Star Reputation</h3>
+<p class="text-on-surface-variant font-body">Thousands of local residents trust us with their home comfort every year.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Overview -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-2xl">
+<span class="text-[10px] font-bold tracking-[0.2em] uppercase text-primary font-label mb-4 block">Expert Solutions</span>
+<h2 class="text-5xl font-extrabold font-headline leading-tight tracking-tighter text-on-surface">Precision Cooling for Every Space</h2>
+</div>
+<a class="group flex items-center gap-2 font-bold text-primary hover:gap-4 transition-all" href="services.html">
+                        View All Services
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Card 1 -->
+<div class="group">
+<div class="aspect-[4/5] rounded-xl overflow-hidden mb-6 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Modern indoor AC wall unit installed in a minimalist living room with high-end architectural details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRIZa-uzCKtj0HrIiuHD48xYGi-Q1ZKytIFFydOolDMJT_YYuRk8HfHOvN3dXmUveNXnJo_THfhesxVn1Q_ri8dazF1CPxZjubdlR0WjtqYbWz7m1_-0cKerhtyV79jmCTyYeTUrzxoWSZqWJOV0yCpiIMCoIMAzHpkfBuEIrg1P7ZZF6rpkNkLMB6BJT4o3_ZQ6JhvN2u9yhO7FxcO5OK0oADI9spWNgODwIDzYlWLfiBE3riFj-GZgiPhtsC4QERETnHDygMC4EF"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<h3 class="text-2xl font-bold font-headline mb-3 text-on-surface">AC Installation</h3>
+<p class="text-on-surface-variant font-body mb-6">Expert sizing and installation of high-efficiency systems tailored to your home's layout.</p>
+<a href="services.html" class="text-sm font-bold tracking-widest uppercase text-primary font-label border-b-2 border-primary/20 pb-1 hover:border-primary transition-all">Learn More</a>
+</div>
+<!-- Card 2 -->
+<div class="group">
+<div class="aspect-[4/5] rounded-xl overflow-hidden mb-6 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Close up of a technician's hands using professional tools to repair internal components of a cooling system" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKSAlJ2DurNl6xyFBbFkkT6gVK3bJtFkJ4UTw63FRvRcx7qr7HTvi_Aa__W1H-0GYAnqBkxOE4irCeG1AWvjHPnLxaiXzIi6G8vUJya2NWppE5Td-J5NXfuPzB1FDfOZhcT_1EQ1q09WKXTQrLZxkYzarLfRPRgdJTkxIvjEEVsOOzHgyW_j2QtrbQLRS_SaCD4sPHkd9JiGf_Gzun6d7rFvG7IdGVit2pNPks-udK1LtLsVS3tmjhMLidGKBwJ0yUtjtXu4LJbTsb"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<h3 class="text-2xl font-bold font-headline mb-3 text-on-surface">AC Repair</h3>
+<p class="text-on-surface-variant font-body mb-6">Fast diagnostic and repair services for all major brands. 24/7 emergency support available.</p>
+<a href="services.html" class="text-sm font-bold tracking-widest uppercase text-primary font-label border-b-2 border-primary/20 pb-1 hover:border-primary transition-all">Learn More</a>
+</div>
+<!-- Card 3 -->
+<div class="group">
+<div class="aspect-[4/5] rounded-xl overflow-hidden mb-6 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Interior of a clean ventilation duct being inspected by a professional showing maintenance excellence" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH5OlwGX3lgOtkwBT0y8aj4-QIHq3XWTMBV7PWia4C0O__R7lhXmAYg6KYSLbT9ymJ9YRaA3bKqUGfqFvMosfhS6AN7yebuwuK6JPcC9FiUeJKJW6h_WGwHxtW3P1fl1-8me9pLgQbDh02y4oVeLReppMHz0EI79OsgjatcLiibAjmH6-W6JTiduiR5VqCGQLnIqQAR0SdfPSlfluEnNYYQefC6n_R3vVV-sXI9SOeRSvMjrOUrJDt8X_aw77k4t0zESXHeGaojncI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<h3 class="text-2xl font-bold font-headline mb-3 text-on-surface">Maintenance</h3>
+<p class="text-on-surface-variant font-body mb-6">Bi-annual checkups to ensure peak performance and extend the lifespan of your equipment.</p>
+<a href="services.html" class="text-sm font-bold tracking-widest uppercase text-primary font-label border-b-2 border-primary/20 pb-1 hover:border-primary transition-all">Learn More</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Brief About Section (Asymmetric) -->
+<section class="py-32 overflow-hidden">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-7 relative">
+<div class="bg-primary-container absolute -top-10 -left-10 w-64 h-64 rounded-full mix-blend-multiply filter blur-3xl opacity-20"></div>
+<div class="relative rounded-2xl overflow-hidden">
+<img class="w-full h-auto aspect-video object-cover" alt="Friendly local HVAC business owner smiling in front of a branded service van in a Studio City residential neighborhood" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDswBHiubEj9_rWjneB0KwaZDLMBK-sRhen8C1njO5k9NJINbtAnezUQWl6fm_WgVifhtcYNjhpTTZ7Rvf_AYbvkHyzmQ9vnqxF3HFM6Y9vRgwKgOaCxR5Q-6I4Pt2vbwY857aMoVytuaA5_o5ZGD0Rha1rj0-9ouhK7qXPZOMV6YpyzJQPOI04k-kz4-JjOOBUhPuA3C4vgnh3c3NYdA9-CgX79qBzDHeXnxSO_EnOSkliRBaE6txfDZfo3UeIOvJE7EKoPsq-IiA1"/>
+</div>
+<div class="absolute -bottom-8 -right-8 bg-surface-container-lowest p-8 rounded-xl shadow-2xl max-w-xs hidden md:block">
+<p class="text-4xl font-extrabold font-headline text-primary mb-2">15+</p>
+<p class="text-on-surface-variant font-body font-medium">Years serving the San Fernando Valley community.</p>
+</div>
+</div>
+<div class="lg:col-span-5">
+<span class="text-[10px] font-bold tracking-[0.2em] uppercase text-primary font-label mb-4 block">Our Story</span>
+<h2 class="text-5xl font-extrabold font-headline leading-tight tracking-tighter text-on-surface mb-8">Rooted in Studio City</h2>
+<p class="text-lg text-on-surface-variant font-body leading-relaxed mb-6">
+                            Founded on the principles of integrity and technical excellence, Studio City Air Conditioning has grown from a single-van operation into the region's premier HVAC specialist.
+                        </p>
+<p class="text-lg text-on-surface-variant font-body leading-relaxed mb-10">
+                            We aren't just a service company; we're your neighbors. We understand the specific climate challenges of the Valley, from blistering summer heatwaves to chilly winter nights.
+                        </p>
+<a href="about.html" class="bg-surface-container-highest text-on-surface px-8 py-4 rounded-md font-bold hover:scale-105 transition-transform inline-block">
+                            Meet Our Team
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 px-8 max-w-screen-2xl mx-auto">
+<div class="cooling-gradient rounded-3xl p-12 md:p-20 text-center text-white relative overflow-hidden">
+<div class="absolute top-0 right-0 w-96 h-96 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
+<div class="relative z-10">
+<h2 class="text-4xl md:text-6xl font-extrabold font-headline mb-8 tracking-tighter">Fast response in the San Fernando Valley.<br/>Call now for service.</h2>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<a class="bg-tertiary-fixed-dim text-primary px-10 py-5 rounded-md font-black text-xl hover:scale-105 transition-transform flex items-center justify-center gap-3" href="tel:7478377697">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">call</span>
+                            (747) 837-7697
+                        </a>
+<a href="contact.html" class="bg-white/10 backdrop-blur-md border border-white/20 text-white px-10 py-5 rounded-md font-bold text-xl hover:bg-white/20 transition-all inline-flex items-center justify-center">
+                            Schedule Online
+                        </a>
+</div>
+<p class="mt-8 text-primary-fixed-dim font-medium tracking-wide">AVERAGE RESPONSE TIME: UNDER 60 MINUTES</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-100 dark:bg-slate-950 w-full pt-20 pb-10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 max-w-screen-2xl mx-auto">
+<div class="md:col-span-1">
+<h2 class="text-2xl font-black text-blue-900 dark:text-blue-100 font-headline uppercase mb-6">Studio City Air Conditioning</h2>
+<p class="text-slate-500 dark:text-slate-400 font-body mb-8 leading-relaxed">
+                    Premium climate control solutions for discerning homes and businesses across the Valley.
+                </p>
+</div>
+<div>
+<h3 class="font-headline text-lg font-bold text-blue-900 dark:text-blue-100 mb-6 uppercase tracking-widest text-sm">Services</h3>
+<ul class="space-y-4">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 transition-colors" href="services.html">AC Installation</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 transition-colors" href="services.html">Emergency Repair</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 transition-colors" href="services.html">Preventative Maintenance</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 transition-colors" href="services.html">Commercial HVAC</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-headline text-lg font-bold text-blue-900 dark:text-blue-100 mb-6 uppercase tracking-widest text-sm">Areas Served</h3>
+<ul class="space-y-4">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-blue-600" href="#">Studio City</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-blue-600" href="#">Sherman Oaks</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-blue-600" href="#">Burbank</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-blue-600" href="#">Encino</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-headline text-lg font-bold text-blue-900 dark:text-blue-100 mb-6 uppercase tracking-widest text-sm">Contact</h3>
+<p class="text-slate-500 dark:text-slate-400 font-body mb-2">Available 24/7 for Emergencies</p>
+<a class="text-xl font-bold text-blue-700 dark:text-blue-300 block mb-6" href="tel:7478377697">(747) 837-7697</a>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-lg">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-lg">mail</span>
+</a>
+</div>
+</div>
+</div>
+<div class="mt-20 pt-10 border-t border-slate-200 dark:border-slate-800 px-8 max-w-screen-2xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-body text-center md:text-left">
+                © 2024 Studio City Air Conditioning. All rights reserved. Licensed &amp; Insured.
+            </p>
+<div class="flex gap-8 text-sm font-bold text-blue-900 dark:text-blue-400 uppercase tracking-widest font-label">
+<a class="hover:opacity-70" href="#">Privacy</a>
+<a class="hover:opacity-70" href="#">Terms</a>
+<a class="hover:opacity-70" href="#">License #837261</a>
+</div>
+</div>
+</footer>
+</body></html>
